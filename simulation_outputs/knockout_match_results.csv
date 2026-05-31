@@ -1,0 +1,33 @@
+match_id,round,date_utc,venue,slot_home,slot_away,home_team,away_team,home_score,away_score,home_expected_goals,away_expected_goals,winner,loser,tie_breaker
+73,Round of 32,2026-06-28T19:00:00Z,"SoFi Stadium, Los Angeles",Runner-up Group A,Runner-up Group B,Mexico,Switzerland,2,1,1.534,1.164,Mexico,Switzerland,
+74,Round of 32,2026-06-29T17:00:00Z,"NRG Stadium, Houston",Winner Group C,Runner-up Group F,Brazil,Sweden,2,1,1.547,1.457,Brazil,Sweden,
+75,Round of 32,2026-06-29T20:30:00Z,"Gillette Stadium, Boston",Winner Group E,Best 3rd (Groups A/B/C/D/F),Germany,Canada,2,1,1.752,1.334,Germany,Canada,
+76,Round of 32,2026-06-30T01:00:00Z,"Estadio BBVA, Monterrey",Winner Group F,Runner-up Group C,Netherlands,Haiti,2,1,1.82,1.412,Netherlands,Haiti,
+77,Round of 32,2026-06-30T17:00:00Z,"AT&T Stadium, Dallas",Runner-up Group E,Runner-up Group I,Côte d'Ivoire,Norway,2,1,1.635,1.168,Côte d'Ivoire,Norway,
+78,Round of 32,2026-06-30T21:00:00Z,"MetLife Stadium, East Rutherford",Winner Group I,Best 3rd (Groups C/D/F/G/H),Iraq,Egypt,2,1,1.758,1.018,Iraq,Egypt,
+79,Round of 32,2026-07-01T01:00:00Z,"Estadio Azteca, Mexico City",Winner Group A,Best 3rd (Groups C/E/F/H/I),South Korea,Senegal,2,1,1.513,1.267,South Korea,Senegal,
+80,Round of 32,2026-07-01T16:00:00Z,"Mercedes-Benz Stadium, Atlanta",Winner Group L,Best 3rd (Groups E/H/I/J/K),Ghana,Argentina,2,1,1.58,1.477,Ghana,Argentina,
+81,Round of 32,2026-07-01T20:00:00Z,"Lumen Field, Seattle",Winner Group G,Best 3rd (Groups A/E/H/I/J),Iran,South Africa,2,1,1.537,1.156,Iran,South Africa,
+82,Round of 32,2026-07-02T00:00:00Z,"Levi's Stadium, Santa Clara",Winner Group D,Best 3rd (Groups B/E/F/I/J),Australia,Ecuador,2,1,1.876,1.135,Australia,Ecuador,
+83,Round of 32,2026-07-02T19:00:00Z,"BMO Field, Toronto",Runner-up Group K,Runner-up Group L,Portugal,Croatia,2,1,1.759,1.298,Portugal,Croatia,
+84,Round of 32,2026-07-02T23:00:00Z,"SoFi Stadium, Los Angeles",Winner Group H,Runner-up Group J,Uruguay,Austria,2,1,1.697,1.251,Uruguay,Austria,
+85,Round of 32,2026-07-03T03:00:00Z,"BC Place, Vancouver",Winner Group B,Best 3rd (Groups E/F/G/I/J),Qatar,Tunisia,2,1,1.682,1.425,Qatar,Tunisia,
+86,Round of 32,2026-07-03T18:00:00Z,"AT&T Stadium, Dallas",Runner-up Group D,Runner-up Group G,USA,New Zealand,2,1,1.645,1.362,USA,New Zealand,
+87,Round of 32,2026-07-03T22:00:00Z,"Hard Rock Stadium, Miami",Winner Group J,Runner-up Group H,Jordan,Spain,1,1,1.359,1.436,Spain,Jordan,expected_goals
+88,Round of 32,2026-07-04T01:30:00Z,"GEHA Field at Arrowhead Stadium, Kansas City",Winner Group K,Best 3rd (Groups D/E/I/J/L),Uzbekistan,England,2,1,1.571,1.359,Uzbekistan,England,
+89,Round of 16,2026-07-04T17:00:00Z,"NRG Stadium, Houston",Winner Match 73,Winner Match 75,Mexico,Germany,1,2,1.408,1.582,Germany,Mexico,
+90,Round of 16,2026-07-04T21:00:00Z,"Lincoln Financial Field, Philadelphia",Winner Match 74,Winner Match 77,Brazil,Côte d'Ivoire,2,1,1.634,1.224,Brazil,Côte d'Ivoire,
+91,Round of 16,2026-07-05T20:00:00Z,"MetLife Stadium, East Rutherford",Winner Match 76,Winner Match 78,Netherlands,Iraq,2,1,1.714,1.471,Netherlands,Iraq,
+92,Round of 16,2026-07-06T00:00:00Z,"Estadio Azteca, Mexico City",Winner Match 79,Winner Match 80,South Korea,Ghana,2,2,1.678,1.805,Ghana,South Korea,expected_goals
+93,Round of 16,2026-07-06T19:00:00Z,"AT&T Stadium, Dallas",Winner Match 83,Winner Match 84,Portugal,Uruguay,1,2,1.365,2.019,Uruguay,Portugal,
+94,Round of 16,2026-07-07T00:00:00Z,"Lumen Field, Seattle",Winner Match 81,Winner Match 82,Iran,Australia,2,2,1.579,1.616,Australia,Iran,expected_goals
+95,Round of 16,2026-07-07T16:00:00Z,"Mercedes-Benz Stadium, Atlanta",Winner Match 86,Winner Match 88,USA,Uzbekistan,1,2,1.375,1.702,Uzbekistan,USA,
+96,Round of 16,2026-07-07T20:00:00Z,"BC Place, Vancouver",Winner Match 85,Winner Match 87,Qatar,Spain,1,2,1.386,1.604,Spain,Qatar,
+97,Quarter-final,2026-07-09T20:00:00Z,"Gillette Stadium, Boston",Winner Match 89,Winner Match 90,Germany,Brazil,2,2,1.733,1.532,Germany,Brazil,expected_goals
+98,Quarter-final,2026-07-10T19:00:00Z,"SoFi Stadium, Los Angeles",Winner Match 93,Winner Match 94,Uruguay,Australia,1,1,1.214,1.378,Australia,Uruguay,expected_goals
+99,Quarter-final,2026-07-11T21:00:00Z,"Hard Rock Stadium, Miami",Winner Match 91,Winner Match 92,Netherlands,Ghana,2,1,1.798,1.441,Netherlands,Ghana,
+100,Quarter-final,2026-07-12T01:00:00Z,"GEHA Field at Arrowhead Stadium, Kansas City",Winner Match 95,Winner Match 96,Uzbekistan,Spain,2,1,1.545,1.445,Uzbekistan,Spain,
+101,Semi-final,2026-07-14T19:00:00Z,"AT&T Stadium, Dallas",Winner Match 97,Winner Match 98,Germany,Australia,2,2,1.668,1.729,Australia,Germany,expected_goals
+102,Semi-final,2026-07-15T19:00:00Z,"Mercedes-Benz Stadium, Atlanta",Winner Match 99,Winner Match 100,Netherlands,Uzbekistan,2,2,1.832,1.543,Netherlands,Uzbekistan,expected_goals
+103,Third-place playoff,2026-07-18T21:00:00Z,"Hard Rock Stadium, Miami",Loser Match 101,Loser Match 102,Germany,Uzbekistan,2,1,1.58,1.414,Germany,Uzbekistan,
+104,Final,2026-07-19T19:00:00Z,"MetLife Stadium, East Rutherford",Winner Match 101,Winner Match 102,Australia,Netherlands,1,2,1.448,1.623,Netherlands,Australia,

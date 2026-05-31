@@ -1,0 +1,18 @@
+{
+  "group_fixtures": "group_fixtures.csv",
+  "knockout_slots": "knockout_slots.csv",
+  "model_dir": "models",
+  "team_aliases_for_model": {
+    "USA": "United States",
+    "Cabo Verde": "Cape Verde",
+    "Côte d'Ivoire": "Ivory Coast"
+  },
+  "group_tie_breakers": [
+    "points",
+    "goal_difference",
+    "goals_for",
+    "team_name"
+  ],
+  "knockout_draw_rule": "winner is team with higher raw expected goals from model",
+  "best_third_assignment": "highest ranked available third-place team matching slot group filter"
+}
