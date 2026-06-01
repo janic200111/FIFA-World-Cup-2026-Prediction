@@ -2,6 +2,8 @@
   "group_fixtures": "group_fixtures.csv",
   "knockout_slots": "knockout_slots.csv",
   "model_dir": "models",
+  "simulations_per_match": 1000,
+  "seed": 42,
   "team_aliases_for_model": {
     "USA": "United States",
     "Cabo Verde": "Cape Verde",
@@ -13,6 +15,8 @@
     "goals_for",
     "team_name"
   ],
-  "knockout_draw_rule": "winner is team with higher raw expected goals from model",
-  "best_third_assignment": "highest ranked available third-place team matching slot group filter"
+  "score_sampling": "Poisson(lambda = XGBoost expected goals)",
+  "approach": "for each scheduled match, sample n Poisson scorelines, use average goals to decide the match, then build tables/tree from those average match results",
+  "knockout_draw_rule": "if average knockout goals are tied, winner is team with higher raw expected goals from model",
+  "best_third_assignment": "backtracking assignment of best third-place teams matching slot group filters"
 }
